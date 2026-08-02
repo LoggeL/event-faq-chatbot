@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <title>Event support</title>
+    <link rel="stylesheet" href="/embed.css">
+  </head>
+  <body>
+    <div class="bot-shell is-loading" id="bot-shell">
+      <button class="launcher" id="launcher" type="button" aria-label="Open event chat" aria-expanded="false">
+        <img id="launcher-logo" alt="">
+        <span class="launcher-pulse" aria-hidden="true"></span>
+        <svg class="launcher-close" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg>
+      </button>
+
+      <section class="chat-panel" id="chat-panel" aria-label="Event support chat" aria-hidden="true">
+        <header class="chat-header">
+          <div class="brand-mark"><img id="header-logo" alt=""></div>
+          <div class="brand-copy">
+            <h1 id="event-name">Event support</h1>
+            <p><span class="online-dot" aria-hidden="true"></span><span id="assistant-label">AI event concierge</span></p>
+          </div>
+          <button class="close-button" id="close-button" type="button" aria-label="Close chat">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17"/></svg>
+          </button>
+        </header>
+
+        <div class="messages" id="messages" role="log" aria-live="polite" aria-label="Conversation"></div>
+        <div class="typing" id="typing" hidden aria-label="Assistant is responding">
+          <span></span><span></span><span></span>
+        </div>
+
+        <section class="handoff" id="handoff" hidden aria-labelledby="handoff-title">
+          <button class="handoff-dismiss" id="handoff-dismiss" type="button" aria-label="Close support form">×</button>
+          <div class="handoff-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg>
+          </div>
+          <h2 id="handoff-title">Contact event support</h2>
+          <p id="handoff-copy">Share your email and this conversation will be sent to the event team.</p>
+          <form id="handoff-form">
+            <label for="visitor-email" id="email-label">Email address</label>
+            <input id="visitor-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+            <label class="consent-row">
+              <input id="privacy-consent" type="checkbox" required>
+              <span id="privacy-copy">I agree to share my email and this transcript with event support. Local records are deleted within 30 days.</span>
+            </label>
+            <a class="privacy-link" id="privacy-link" target="_blank" rel="noopener" hidden>Privacy policy ↗</a>
+            <button class="handoff-submit" id="handoff-submit" type="submit">Send to support</button>
+          </form>
+        </section>
+
+        <form class="composer" id="chat-form">
+          <label class="sr-only" for="message-input" id="message-label">Message</label>
+          <textarea id="message-input" rows="1" maxlength="1000" enterkeyhint="send" placeholder="Ask about tickets, parking, hours…" required></textarea>
+          <button id="send-button" type="submit" aria-label="Send message">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 14-7-4 14-3-5-7-2Zm7 2 3-3"/></svg>
+          </button>
+        </form>
+        <footer class="chat-footer">
+          <span id="footer-note">AI answers from approved event information</span>
+          <a id="ticket-link" target="_blank" rel="noopener">Tickets ↗</a>
+        </footer>
+      </section>
+    </div>
+    <script src="/embed.js" defer></script>
+  </body>
+</html>

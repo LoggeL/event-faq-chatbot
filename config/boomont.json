@@ -1,0 +1,21 @@
+{
+  "id": "boomont",
+  "name": "The BooMont",
+  "logoUrl": "https://theboomont.com/wp-content/uploads/2025/08/BooMonogramDetail-300x295.png",
+  "theme": {
+    "primary": "#ff6a21",
+    "accent": "#ffd166",
+    "background": "#100d17",
+    "surface": "#21192d",
+    "text": "#fffaf2"
+  },
+  "welcomeMessage": {
+    "en": "Welcome to The BooMont. What can I help you with?",
+    "es": "Te damos la bienvenida a The BooMont. ¿En qué puedo ayudarte?"
+  },
+  "ticketUrl": "https://fareharbor.com/embeds/book/boo/",
+  "supportEmail": "${BOOMONT_SUPPORT_EMAIL}",
+  "privacyUrl": "https://theboomont.com/privacy-policy/",
+  "knowledgeFile": "./knowledge/boomont.md",
+  "dynamicDataFile": "./dynamic/boomont.json"
+}

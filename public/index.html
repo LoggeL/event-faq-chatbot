@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>Event Concierge · Live Demo</title>
+    <link rel="stylesheet" href="/demo.css">
+  </head>
+  <body>
+    <main>
+      <header class="hero">
+        <p class="eyebrow"><span></span> Live provider-backed demo</p>
+        <h1>Two events.<br><em>One helpful concierge.</em></h1>
+        <p class="intro">Grounded answers in English and Spanish, with a direct handoff to the event team when the source material runs out.</p>
+        <div class="status-row">
+          <span>OpenRouter · GPT-5.6 Luna</span>
+          <span>Resend handoff</span>
+          <span>30-day retention</span>
+        </div>
+      </header>
+
+      <section class="demo-grid" aria-label="Chatbot demos">
+        <article class="demo-card boomont-card">
+          <div class="card-heading">
+            <div>
+              <p class="card-kicker">Mysterious adventure</p>
+              <h2>The BooMont</h2>
+            </div>
+            <a href="/embed/boomont" target="_blank" rel="noopener">Open <span aria-hidden="true">↗</span></a>
+          </div>
+          <iframe src="/embed/boomont?mode=preview" title="The BooMont chatbot demo"></iframe>
+        </article>
+
+        <article class="demo-card snowday-card">
+          <div class="card-heading">
+            <div>
+              <p class="card-kicker">Holiday experience</p>
+              <h2>SNOWDAY Dallas</h2>
+            </div>
+            <a href="/embed/snowday" target="_blank" rel="noopener">Open <span aria-hidden="true">↗</span></a>
+          </div>
+          <iframe src="/embed/snowday?mode=preview" title="SNOWDAY Dallas chatbot demo"></iframe>
+        </article>
+      </section>
+
+      <section class="embed-docs">
+        <div>
+          <p class="eyebrow"><span></span> Installation</p>
+          <h2>One line on either site.</h2>
+          <p>The script injects an isolated iframe, so host-page styles cannot leak into the chat experience.</p>
+        </div>
+        <pre><code>&lt;script
+  src="https://chat.logge.top/widget.js"
+  data-event="boomont"&gt;
+&lt;/script&gt;</code></pre>
+      </section>
+    </main>
+    <footer>
+      <span>Event Concierge MVP</span>
+      <span>English · Español</span>
+    </footer>
+  </body>
+</html>

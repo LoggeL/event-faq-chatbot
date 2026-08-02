@@ -1,0 +1,21 @@
+{
+  "id": "snowday",
+  "name": "SNOWDAY Dallas",
+  "logoUrl": "https://www.snowdaydallas.com/wp-content/uploads/2024/08/cropped-SnodaySantaland24Logo-270x270.png",
+  "theme": {
+    "primary": "#2458e6",
+    "accent": "#ef476f",
+    "background": "#eef8ff",
+    "surface": "#ffffff",
+    "text": "#15213d"
+  },
+  "welcomeMessage": {
+    "en": "Hi! What would you like to know about SNOWDAY or Santaland?",
+    "es": "¡Hola! ¿Qué te gustaría saber sobre SNOWDAY o Santaland?"
+  },
+  "ticketUrl": "https://tickets.snowdaydallas.com/",
+  "supportEmail": "${SNOWDAY_SUPPORT_EMAIL}",
+  "privacyUrl": "https://www.snowdaydallas.com/",
+  "knowledgeFile": "./knowledge/snowday.md",
+  "dynamicDataFile": "./dynamic/snowday.json"
+}

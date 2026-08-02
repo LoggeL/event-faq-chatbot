@@ -1,0 +1,19 @@
+{
+  "prices": [
+    {
+      "name": "Adult ticket (starting price)",
+      "price": 25,
+      "currency": "USD"
+    },
+    {
+      "name": "Child age 12 and under (starting price)",
+      "price": 15,
+      "currency": "USD"
+    }
+  ],
+  "availability": {
+    "status": "unknown",
+    "updatedAt": "2026-08-03T00:00:00Z"
+  },
+  "ticketUrl": "https://fareharbor.com/embeds/book/boo/"
+}
